@@ -1,5 +1,3 @@
-BetterC rules for Mir
-=====================
 
 1. There are two kinds of betterC libraries
  * Precompiled betterC library with `extern(C)` ABI and optionally D ABI. Good practice is to add C headers. Example: https://github.com/tamediadigital/hll-d.
