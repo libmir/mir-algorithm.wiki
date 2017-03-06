@@ -12,6 +12,7 @@ BetterC rules for Mir
  * No core.cpuid, `mir-cpuid` can be used instead.
  * No module constructors, destructors. `extern(C)` functions can be used instead.
  * No `shared`, `__gshared` can be used instead.
+ * No std.random, mir-random can be used instead.
  * No std.algorithm, std.range and many other Phobos modules. `mir-*` libraries can be used instead.
  * No std.experimental.allocator, we need to fork it!
  * No one line array operations, `mir.ndslice.algorithm` can be used instead.
