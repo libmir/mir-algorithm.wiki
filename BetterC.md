@@ -1,7 +1,10 @@
 BetterC rules for Mir
 =====================
 
-1. No DRuntime linking dependencies
+1. There are two kinds of betterC libraries
+ * Precompiled betterC library with `extern(C)` ABI and optionally D ABI. Good practice is to add C headers. Example: https://github.com/tamediadigital/hll-d.
+ * Generic betterC library that can be used to write precompiled betterC libraries. Example `mir-algorithm`.
+2. No DRuntime linking dependencies
  * No GC
  * No classes
  * No core.thread, low level mir-thread should be created instead
@@ -12,6 +15,6 @@ BetterC rules for Mir
  * No std.algorithm, std.range and many other Phobos modules. `mir-*` libraries can be used instead.
  * No std.experimental.allocator, we need to fork it!
  * No one line array operations, `mir.ndslice.algorithm` can be used instead.
-2. There are two kinds of betterC libraries
- * Precompiled betterC library with `extern(C)` ABI and optionally D ABI. Good practice is to add C headers. Example: https://github.com/tamediadigital/hll-d.
- * Generic betterC library that can be used to write precompiled betterC libraries. Example `mir-algorithm`.
+3. Approved Phobos modules
+ * std.traits (100%)
+ * std.meta (95%)
