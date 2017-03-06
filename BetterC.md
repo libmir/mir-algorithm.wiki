@@ -2,8 +2,8 @@ BetterC rules for Mir
 =====================
 
 1. No DRuntime linking dependencies
- a. No GC
- b. No classes
+ a) No GC
+ b) No classes
  c. No core.thread, low level mir-thread should be created instead
  d. No core.math / std.math, mir-math can be used instead.
  c. No core.cpuid, `mir-cpuid` can be used instead.
