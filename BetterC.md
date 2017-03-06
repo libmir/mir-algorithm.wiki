@@ -13,5 +13,5 @@ BetterC rules for Mir
  * No std.experimental.allocator, we need to fork it!
  * No one line array operations, `mir.ndslice.algorithm` can be used instead.
 2. There are two kinds of betterC libraries
- a. Precompiled betterC library with `extern(C)` ABI and optionally D ABI. Good practice is to add C headers. Example: https://github.com/tamediadigital/hll-d.
- b. Generic betterC library that can be used to write precompiled betterC libraries. Example `mir-algorithm`.
+ * Precompiled betterC library with `extern(C)` ABI and optionally D ABI. Good practice is to add C headers. Example: https://github.com/tamediadigital/hll-d.
+ * Generic betterC library that can be used to write precompiled betterC libraries. Example `mir-algorithm`.
